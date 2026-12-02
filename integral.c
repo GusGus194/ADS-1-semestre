@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-// Um programa que leia um número n e calcule a soma de todos os números inteiros de 1 até n.
+// Um programa que le um número n e calcule a soma de todos os números inteiros de 1 até n.
 
 int main()
 {
