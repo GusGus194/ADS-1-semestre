@@ -17,4 +17,5 @@ int main()
     }
     printf("\nO MDC e: %d", m);
     return 0;
+    //abububle
 }
